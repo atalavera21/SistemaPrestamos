@@ -1,0 +1,79 @@
+﻿@model SistemaPrestamos.Models.ViewModels.PrestamoDetalleVM
+@{
+    ViewData["Title"] = "Detalle Préstamo";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>📄 Préstamo #@Model.Id</h2>
+    <span class="badge fs-6 @(Model.Estado.ToString() == "Desembolsado" ? "bg-success" : Model.Estado.ToString() == "Moroso" ? "bg-danger" : "bg-warning text-dark")">
+        @Model.Estado
+    </span>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-5">Cliente</dt>
+            <dd class="col-sm-7">@Model.NombreCliente</dd>
+            <dt class="col-sm-5">DNI</dt>
+            <dd class="col-sm-7">@Model.DniCliente</dd>
+            <dt class="col-sm-5">Monto</dt>
+            <dd class="col-sm-7">S/. @Model.Monto.ToString("N2")</dd>
+            <dt class="col-sm-5">Tasa Mensual</dt>
+            <dd class="col-sm-7">@((Model.TasaInteresMensual * 100).ToString("N1"))%</dd>
+            <dt class="col-sm-5">Plazo</dt>
+            <dd class="col-sm-7">@Model.PlazoMeses meses</dd>
+            <dt class="col-sm-5">Total a Pagar</dt>
+            <dd class="col-sm-7 fw-bold">S/. @Model.TotalAPagar.ToString("N2")</dd>
+            <dt class="col-sm-5">Total Intereses</dt>
+            <dd class="col-sm-7 text-danger">S/. @Model.TotalIntereses.ToString("N2")</dd>
+        </dl>
+    </div>
+</div>
+
+@if (Model.Estado == SistemaPrestamos.Models.Enums.EstadoPrestamo.Solicitado)
+{
+    <form asp-action="Desembolsar" asp-route-id="@Model.Id" method="post" class="mb-4">
+        @Html.AntiForgeryToken()
+        <button type="submit" class="btn btn-success"
+                onclick="return confirm('¿Confirma el desembolso de S/. @Model.Monto.ToString("N2")?')">
+            ✅ Aprobar y Desembolsar
+        </button>
+    </form>
+}
+
+@if (Model.Cuotas.Any())
+{
+    <h4>📅 Cronograma de Cuotas</h4>
+    <table class="table table-sm table-bordered table-hover">
+        <thead class="table-primary">
+            <tr>
+                <th>#</th>
+                <th>Vencimiento</th>
+                <th>Capital</th>
+                <th>Interés</th>
+                <th>Total</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in Model.Cuotas)
+            {
+                <tr>
+                    <td>@c.NumeroCuota</td>
+                    <td>@c.FechaVencimiento.ToString("dd/MM/yyyy")</td>
+                    <td>S/. @c.MontoCapital.ToString("N2")</td>
+                    <td>S/. @c.MontoInteres.ToString("N2")</td>
+                    <td>S/. @c.MontoTotal.ToString("N2")</td>
+                    <td>
+                        <span class="badge @(c.Estado.ToString() == "Pagada" ? "bg-success" : c.Estado.ToString() == "Vencida" ? "bg-danger" : "bg-secondary")">
+                            @c.Estado
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<a asp-action="Index" class="btn btn-secondary mt-2">Volver</a>

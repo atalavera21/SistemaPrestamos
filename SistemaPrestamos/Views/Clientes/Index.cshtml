@@ -1,0 +1,35 @@
+﻿@model IEnumerable<SistemaPrestamos.Models.Entities.Cliente>
+@{
+    ViewData["Title"] = "Clientes";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>👥 Clientes</h2>
+    <a asp-action="Crear" class="btn btn-primary">+ Nuevo Cliente</a>
+</div>
+
+<table class="table table-hover table-bordered">
+    <thead class="table-primary">
+        <tr>
+            <th>DNI</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Fecha Registro</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Dni</td>
+                <td>@c.Nombre @c.Apellido</td>
+                <td>@c.Telefono</td>
+                <td>@c.FechaRegistro.ToString("dd/MM/yyyy")</td>
+                <td>
+                    <a asp-action="Detalle" asp-route-id="@c.Id" class="btn btn-sm btn-outline-primary">Ver</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
