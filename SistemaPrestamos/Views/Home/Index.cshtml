@@ -1,8 +1,36 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">💰 Sistema de Préstamos</h1>
+    <p class="text-muted">Gestiona clientes, préstamos y cobranzas</p>
+</div>
+
+<div class="row g-4 justify-content-center">
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-body text-center">
+                <div class="fs-1 mb-3">👥</div>
+                <h5 class="card-title">Clientes</h5>
+                <p class="card-text text-muted">Registra y gestiona los clientes del sistema.</p>
+                <a asp-controller="Clientes" asp-action="Index" class="btn btn-primary me-2">Ver Clientes</a>
+                <a asp-controller="Clientes" asp-action="Crear" class="btn btn-outline-primary">+ Nuevo</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card shadow-sm h-100">
+            <div class="card-body text-center">
+                <div class="fs-1 mb-3">📋</div>
+                <h5 class="card-title">Préstamos</h5>
+                <p class="card-text text-muted">Crea solicitudes, aprueba y desembolsa préstamos.</p>
+                <a asp-controller="Prestamos" asp-action="Index" class="btn btn-primary me-2">Ver Préstamos</a>
+                <a asp-controller="Prestamos" asp-action="Crear" class="btn btn-outline-primary">+ Nuevo</a>
+            </div>
+        </div>
+    </div>
+
 </div>

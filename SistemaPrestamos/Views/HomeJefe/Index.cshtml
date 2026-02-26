@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Panel Jefe";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">👔 Panel del Jefe</h1>
+    <p class="text-muted">Bienvenido, @User.Identity!.Name</p>
+</div>
+
+<div class="row g-4 justify-content-center">
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center p-3 h-100">
+            <div class="fs-1">📋</div>
+            <h6 class="mt-2">Préstamos Pendientes</h6>
+            <p class="text-muted small">Aprueba o rechaza solicitudes</p>
+            <a asp-controller="Prestamos" asp-action="Index"
+               class="btn btn-primary btn-sm mt-auto">Ver</a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center p-3 h-100">
+            <div class="fs-1">👥</div>
+            <h6 class="mt-2">Clientes</h6>
+            <p class="text-muted small">Ver todos los clientes</p>
+            <a asp-controller="Clientes" asp-action="Index"
+               class="btn btn-primary btn-sm mt-auto">Ver</a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card shadow-sm text-center p-3 h-100">
+            <div class="fs-1">📊</div>
+            <h6 class="mt-2">Reportes</h6>
+            <p class="text-muted small">Cartera, morosidad, flujo de caja</p>
+            <a href="#" class="btn btn-secondary btn-sm mt-auto">Próximamente</a>
+        </div>
+    </div>
+</div>
+
+<div class="mt-4 text-end">
+    <a asp-controller="Account" asp-action="Logout" class="btn btn-outline-danger btn-sm">
+        Cerrar Sesión
+    </a>
+</div>

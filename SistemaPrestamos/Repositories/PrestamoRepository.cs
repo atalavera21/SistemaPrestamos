@@ -1,9 +1,13 @@
 ﻿using Dapper;
-
 using SistemaPrestamos.Data;
 using SistemaPrestamos.Models.Entities;
+using SistemaPrestamos.Repositories.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
 
-namespace SistemaPrestamos.Repositories.Interfaces
+namespace SistemaPrestamos.Repositories
 {
     public class PrestamoRepository : IPrestamoRepository
     {

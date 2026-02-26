@@ -1,9 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using SistemaPrestamos.Helpers;
 using SistemaPrestamos.Models.ViewModels;
 using SistemaPrestamos.Services.Interfaces;
 
 namespace SistemaPrestamos.Controllers
 {
+    [Authorize(Roles = $"{Roles.Usuario},{Roles.Jefe}")]
     public class ClientesController : Controller
     {
         private readonly IClienteService _clienteService;

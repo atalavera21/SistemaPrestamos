@@ -14,32 +14,127 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Content Include="obj\Debug\net10.0\ApiEndpoints.json" />
+    <Content Include="obj\Debug\net10.0\rbcswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjimswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmcshtml.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\rjsmrazor.dswa.cache.json" />
     <Content Include="obj\Debug\net10.0\rpswa.dswa.cache.json" />
+    <Content Include="obj\Debug\net10.0\scopedcss\bundle\SistemaPrestamos.styles.css" />
+    <Content Include="obj\Debug\net10.0\scopedcss\projectbundle\SistemaPrestamos.bundle.scp.css" />
+    <Content Include="obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css" />
+    <Content Include="obj\Debug\net10.0\SistemaPrestamos.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\net10.0\SistemaPrestamos.sourcelink.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.endpoints.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.build.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.development.json" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.references.upToDateCheck.txt" />
     <Content Include="obj\Debug\net10.0\staticwebassets.removed.txt" />
+    <Content Include="obj\Debug\net10.0\staticwebassets.upToDateCheck.txt" />
     <Content Include="obj\project.assets.json" />
     <Content Include="obj\SistemaPrestamos.csproj.nuget.dgspec.json" />
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Dapper" Version="2.1.66" />
-    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="obj\Debug\net10.0\refint\" />
-    <Folder Include="obj\Debug\net10.0\ref\" />
-    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
-  </ItemGroup>
-
-  <ItemGroup>
+    <None Include="obj\Debug\net10.0\apphost.exe" />
+    <None Include="obj\Debug\net10.0\compressed\2e59c574zh-{0}-tdbxkamptv-tdbxkamptv.gz" />
+    <None Include="obj\Debug\net10.0\compressed\2fh0i3mpif-{0}-c2oey78nd0-c2oey78nd0.gz" />
+    <None Include="obj\Debug\net10.0\compressed\2td8763fju-{0}-j8nt1uk1j4-j8nt1uk1j4.gz" />
+    <None Include="obj\Debug\net10.0\compressed\3k3t5uk5y2-{0}-61n19gt1b8-61n19gt1b8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\3r3mtvf3on-{0}-06098lyss8-06098lyss8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\436bac8p1p-{0}-j5mq2jizvt-j5mq2jizvt.gz" />
+    <None Include="obj\Debug\net10.0\compressed\456k3smjjv-{0}-pk9g2wxc8p-pk9g2wxc8p.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4apaahk6am-{0}-37tfw0ft22-37tfw0ft22.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4jrqcdalxy-{0}-ee0r1s7dh0-ee0r1s7dh0.gz" />
+    <None Include="obj\Debug\net10.0\compressed\4yd05o7dc9-{0}-c2jlpeoesf-c2jlpeoesf.gz" />
+    <None Include="obj\Debug\net10.0\compressed\54iwxpc3h1-{0}-47otxtyo56-47otxtyo56.gz" />
+    <None Include="obj\Debug\net10.0\compressed\5glkt3oi39-{0}-mrlpezrjn3-mrlpezrjn3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\8ja8iux86b-{0}-h1s4sie4z3-h1s4sie4z3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\a6xsqlc5z5-{0}-fsbi9cje9m-fsbi9cje9m.gz" />
+    <None Include="obj\Debug\net10.0\compressed\bzv497ljs7-{0}-ub07r2b239-ub07r2b239.gz" />
+    <None Include="obj\Debug\net10.0\compressed\cjlgow10qd-{0}-63fj8s7r0e-63fj8s7r0e.gz" />
+    <None Include="obj\Debug\net10.0\compressed\cr6agrryf3-{0}-vr1egmr9el-vr1egmr9el.gz" />
+    <None Include="obj\Debug\net10.0\compressed\era51svf0w-{0}-bqjiyaj88i-bqjiyaj88i.gz" />
+    <None Include="obj\Debug\net10.0\compressed\f05p2l0ljl-{0}-ausgxo2sd3-ausgxo2sd3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\f2l2w9rio3-{0}-notf2xhcfb-notf2xhcfb.gz" />
+    <None Include="obj\Debug\net10.0\compressed\fpgwvg47q7-{0}-pj5nd1wqec-pj5nd1wqec.gz" />
+    <None Include="obj\Debug\net10.0\compressed\g15ber5e9y-{0}-b7pk76d08c-b7pk76d08c.gz" />
+    <None Include="obj\Debug\net10.0\compressed\hzf5rzspek-{0}-0i3buxo5is-0i3buxo5is.gz" />
+    <None Include="obj\Debug\net10.0\compressed\i2w9yu6udw-{0}-6cfz1n2cew-6cfz1n2cew.gz" />
+    <None Include="obj\Debug\net10.0\compressed\j2uhtlc8gg-{0}-ag7o75518u-ag7o75518u.gz" />
+    <None Include="obj\Debug\net10.0\compressed\k0oaba4y7l-{0}-cosvhxvwiu-cosvhxvwiu.gz" />
+    <None Include="obj\Debug\net10.0\compressed\kafeongjcg-{0}-lcd1t2u6c8-lcd1t2u6c8.gz" />
+    <None Include="obj\Debug\net10.0\compressed\kkdzv89dp5-{0}-4v8eqarkd7-4v8eqarkd7.gz" />
+    <None Include="obj\Debug\net10.0\compressed\lirs3i01jj-{0}-46ein0sx1k-46ein0sx1k.gz" />
+    <None Include="obj\Debug\net10.0\compressed\m7681wbdvf-{0}-x0q3zqp4vz-x0q3zqp4vz.gz" />
+    <None Include="obj\Debug\net10.0\compressed\mpnkp2m2qj-{0}-493y06b0oq-493y06b0oq.gz" />
+    <None Include="obj\Debug\net10.0\compressed\mpsj0kjabz-{0}-nvvlpmu67g-nvvlpmu67g.gz" />
+    <None Include="obj\Debug\net10.0\compressed\mrcgav52k5-{0}-6pdc2jztkx-6pdc2jztkx.gz" />
+    <None Include="obj\Debug\net10.0\compressed\n68t9lzl8d-{0}-kbrnm935zg-kbrnm935zg.gz" />
+    <None Include="obj\Debug\net10.0\compressed\n8xs8lvm6a-{0}-lzl9nlhx6b-lzl9nlhx6b.gz" />
+    <None Include="obj\Debug\net10.0\compressed\nax7d6hwl0-{0}-d7shbmvgxk-d7shbmvgxk.gz" />
+    <None Include="obj\Debug\net10.0\compressed\p33kooo3u4-{0}-83jwlth58m-83jwlth58m.gz" />
+    <None Include="obj\Debug\net10.0\compressed\p7ewh0izuk-{0}-y7v9cxd14o-y7v9cxd14o.gz" />
+    <None Include="obj\Debug\net10.0\compressed\pb0pai0dma-{0}-rzd6atqjts-rzd6atqjts.gz" />
+    <None Include="obj\Debug\net10.0\compressed\pdovy6lhm4-{0}-ttgo8qnofa-ttgo8qnofa.gz" />
+    <None Include="obj\Debug\net10.0\compressed\poac4z3a9n-{0}-mlv21k5csn-mlv21k5csn.gz" />
+    <None Include="obj\Debug\net10.0\compressed\q3xxzpwnkz-{0}-aexeepp0ev-aexeepp0ev.gz" />
+    <None Include="obj\Debug\net10.0\compressed\qli3db7481-{0}-j8nt1uk1j4-j8nt1uk1j4.gz" />
+    <None Include="obj\Debug\net10.0\compressed\qyp1ge9fdm-{0}-fvhpjtyr6v-fvhpjtyr6v.gz" />
+    <None Include="obj\Debug\net10.0\compressed\r5qsm6vrir-{0}-v0zj4ognzu-v0zj4ognzu.gz" />
+    <None Include="obj\Debug\net10.0\compressed\rx4kptreov-{0}-0j3bgjxly4-0j3bgjxly4.gz" />
+    <None Include="obj\Debug\net10.0\compressed\rz22usqp4v-{0}-jj8uyg4cgr-jj8uyg4cgr.gz" />
+    <None Include="obj\Debug\net10.0\compressed\sg89lnjlle-{0}-87fc7y1x7t-87fc7y1x7t.gz" />
+    <None Include="obj\Debug\net10.0\compressed\sxxnfsf34p-{0}-erw9l3u2r3-erw9l3u2r3.gz" />
+    <None Include="obj\Debug\net10.0\compressed\tfoy1l4eog-{0}-iovd86k7lj-iovd86k7lj.gz" />
+    <None Include="obj\Debug\net10.0\compressed\tqi73geg3s-{0}-k8d9w2qqmf-k8d9w2qqmf.gz" />
+    <None Include="obj\Debug\net10.0\compressed\u3cwy8r4ul-{0}-s35ty4nyc5-s35ty4nyc5.gz" />
+    <None Include="obj\Debug\net10.0\compressed\u9haqoaefy-{0}-dxx9fxp4il-dxx9fxp4il.gz" />
+    <None Include="obj\Debug\net10.0\compressed\uemuq1me3k-{0}-b9sayid5wm-b9sayid5wm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\vhpkrxjvuh-{0}-hrwsygsryq-hrwsygsryq.gz" />
+    <None Include="obj\Debug\net10.0\compressed\wcw5rggoas-{0}-jd9uben2k1-jd9uben2k1.gz" />
+    <None Include="obj\Debug\net10.0\compressed\wf1bs0zmkg-{0}-khv3u5hwcm-khv3u5hwcm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\x6xpiwj2kq-{0}-xtxxf3hu2r-xtxxf3hu2r.gz" />
+    <None Include="obj\Debug\net10.0\compressed\xep8q5im6g-{0}-r4e9w2rdcm-r4e9w2rdcm.gz" />
+    <None Include="obj\Debug\net10.0\compressed\xv2rxdpxhq-{0}-o1o13a6vjx-o1o13a6vjx.gz" />
+    <None Include="obj\Debug\net10.0\compressed\xv9jexaybj-{0}-356vix0kms-356vix0kms.gz" />
+    <None Include="obj\Debug\net10.0\compressed\y0yw5kdh5e-{0}-2z0ns9nrw6-2z0ns9nrw6.gz" />
+    <None Include="obj\Debug\net10.0\compressed\yuqy9f7cjw-{0}-muycvpuwrr-muycvpuwrr.gz" />
+    <None Include="obj\Debug\net10.0\compressed\z30n5eubf1-{0}-ft3s53vfgj-ft3s53vfgj.gz" />
+    <None Include="obj\Debug\net10.0\refint\SistemaPrestamos.dll" />
+    <None Include="obj\Debug\net10.0\ref\SistemaPrestamos.dll" />
+    <None Include="obj\Debug\net10.0\SistemaP.96546F00.Up2Date" />
     <None Include="obj\Debug\net10.0\SistemaPrestamos.AssemblyInfoInputs.cache" />
     <None Include="obj\Debug\net10.0\SistemaPrestamos.assets.cache" />
     <None Include="obj\Debug\net10.0\SistemaPrestamos.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.csproj.BuildWithSkipAnalyzers" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.dll" />
     <None Include="obj\Debug\net10.0\SistemaPrestamos.GeneratedMSBuildEditorConfig.editorconfig" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.genruntimeconfig.cache" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.MvcApplicationPartsAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\SistemaPrestamos.pdb" />
     <None Include="obj\Debug\net10.0\SistemaPrestamos.RazorAssemblyInfo.cache" />
+    <None Include="obj\Debug\net10.0\staticwebassets.build.json.cache" />
+    <None Include="obj\Debug\net10.0\swae.build.ex.cache" />
     <None Include="obj\project.nuget.cache" />
     <None Include="obj\SistemaPrestamos.csproj.nuget.g.props" />
     <None Include="obj\SistemaPrestamos.csproj.nuget.g.targets" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.3">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="obj\Debug\net10.0\staticwebassets\" />
   </ItemGroup>
 
 </Project>

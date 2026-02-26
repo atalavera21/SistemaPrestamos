@@ -1,9 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using SistemaPrestamos.Helpers;
 using SistemaPrestamos.Models.ViewModels;
 using SistemaPrestamos.Services.Interfaces;
 
 namespace SistemaPrestamos.Controllers
 {
+    [Authorize(Roles = $"{Roles.Usuario},{Roles.Jefe}")]
     public class PrestamosController : Controller
     {
         private readonly IPrestamoService _prestamoService;
@@ -56,6 +59,7 @@ namespace SistemaPrestamos.Controllers
             return View(detalle);
         }
 
+        [Authorize(Roles = Roles.Jefe)]
         [HttpPost]
         public async Task<IActionResult> Desembolsar(int id)
         {
